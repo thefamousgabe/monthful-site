@@ -8,7 +8,7 @@ Monthful is a monthly planner for iPhone and iPad where the month is the home sc
 
 **How do I write?** Pick the pen and write with your finger, any stylus or Apple Pencil. On iPhone, tap a day to write in it.
 
-**How do I open a day's page?** Tap the date number. On iPhone, open the day, then choose the day's page from the ••• menu.
+**How do I open a day's page?** Tap the date number. On iPhone, tap the day, then tap Full Page.
 
 **How do I type instead?** Tap the keyboard button in the toolbar, then tap the page where the note should go.
 
